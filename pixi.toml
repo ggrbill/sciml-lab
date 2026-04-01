@@ -1,5 +1,5 @@
 [workspace]
-name = "scimllab"
+name = "sciml-lab"
 version = "0.1.0"
 description = "Experiments, notebooks, and tools for Scientific Machine Learning."
 authors = [

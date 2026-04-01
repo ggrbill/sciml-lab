@@ -1,11 +1,11 @@
-# ScimlLab
+# Sciml Lab
 
 A personal study repository exploring **Scientific Machine Learning (SciML)** with a focus on Physics-Informed Neural Networks (PINNs), using Python and [pixi](https://pixi.sh) as the package manager.
 
 ## Structure
 
 ```
-scimllab/
+sciml-lab/
 ├── notebooks/       # Study notebooks on SciML topics
 └── pixi.toml        # Pixi environment configuration
 ```
@@ -23,8 +23,8 @@ scimllab/
 
 2. Clone the repository and install dependencies:
    ```bash
-   git clone https://github.com/your-username/scimllab.git
-   cd scimllab
+   git clone https://github.com/your-username/sciml-lab.git
+   cd sciml-lab
    pixi install
    ```
 
